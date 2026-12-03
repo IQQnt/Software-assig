@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friendship & My Best Friend - Presentation Slides</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #070a12;
+            color: #e2e8f0;
+        }
+
+        /* Subtle ambient glow behind everything */
+        .ambient {
+            background-image:
+                radial-gradient(60rem 40rem at 12% 0%, rgba(99, 102, 241, 0.16), transparent 60%),
+                radial-gradient(55rem 35rem at 92% 15%, rgba(245, 158, 11, 0.10), transparent 60%),
+                radial-gradient(60rem 40rem at 50% 110%, rgba(16, 185, 129, 0.12), transparent 60%);
+        }
+
+        /* Soft custom scrollbar (mobile only, since desktop doesn't scroll) */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(148, 163, 184, 0.25);
+            border-radius: 999px;
+        }
+    </style>
+</head>
+<body class="relative h-screen w-screen overflow-hidden p-4 sm:p-6 flex flex-col justify-between">
+
+    <!-- Ambient background layer -->
+    <div class="ambient pointer-events-none fixed inset-0 -z-10"></div>
+
+    <!-- Top Compact Header -->
+    <header class="flex items-center justify-between pb-3 shrink-0">
+        <div class="flex items-center gap-3">
+            
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">
+                Friendship &amp; My Best Friend
+            </h1>
+        </div>
+    </header>
+
+    <!-- 2x2 Single-Viewport Grid (Zero Scroll on desktop) -->
+    <main class="grid grid-cols-1 md:grid-cols-2 md:grid-rows-2 gap-4 sm:gap-5 flex-1 min-h-0 overflow-y-auto md:overflow-hidden">
+
+        <!-- CARD 1: THE BASICS -->
+        <section class="relative overflow-hidden bg-slate-900/60 backdrop-blur-sm rounded-2xl border border-white/10 p-5 sm:p-6 flex flex-col justify-between min-h-0 shadow-lg shadow-black/40 transition-colors duration-300 hover:border-indigo-400/30">
+            <div class="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-indigo-500 via-violet-500 to-transparent"></div>
+            <div class="flex items-center justify-between border-b border-white/10 pb-2">
+                <h2 class="text-xl sm:text-2xl font-extrabold text-indigo-300">
+                    Friendship: The Basics
+                </h2>
+                <span class="text-xs font-bold text-slate-500">1</span>
+            </div>
+            <ul class="my-auto space-y-2.5 text-lg sm:text-2xl font-bold text-slate-100">
+                <li class="flex items-center gap-3">
+                    <span class="w-2.5 h-2.5 rounded-full bg-indigo-400 shrink-0 shadow-[0_0_12px_rgba(129,140,248,0.8)]"></span>
+                    Trust
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="w-2.5 h-2.5 rounded-full bg-indigo-400 shrink-0 shadow-[0_0_12px_rgba(129,140,248,0.8)]"></span>
+                    Emotional support
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="w-2.5 h-2.5 rounded-full bg-indigo-400 shrink-0 shadow-[0_0_12px_rgba(129,140,248,0.8)]"></span>
+                    Being there for you
+                </li>
+            </ul>
+        </section>
+
+        <!-- CARD 2: WHAT MATTERS MOST -->
+        <section class="relative overflow-hidden bg-amber-500/[0.06] backdrop-blur-sm rounded-2xl border border-amber-400/20 p-5 sm:p-6 flex flex-col justify-between min-h-0 shadow-lg shadow-black/40 transition-colors duration-300 hover:border-amber-300/40">
+            <div class="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-amber-400 via-orange-400 to-transparent"></div>
+            <div class="flex items-center justify-between border-b border-amber-400/20 pb-2">
+                <h2 class="text-xl sm:text-2xl font-extrabold text-amber-300">
+                    What Matters Most
+                </h2>
+                <span class="text-xs font-bold text-amber-500/70">2</span>
+            </div>
+            <ul class="my-auto space-y-2.5 text-lg sm:text-2xl font-bold text-slate-100">
+                <li class="flex items-center gap-3">
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-400 shrink-0 shadow-[0_0_12px_rgba(251,191,36,0.8)]"></span>
+                    Handling negative emotions
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-400 shrink-0 shadow-[0_0_12px_rgba(251,191,36,0.8)]"></span>
+                    Good times vs. Tough times
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-400 shrink-0 shadow-[0_0_12px_rgba(251,191,36,0.8)]"></span>
+                    No emotional obstacles &rarr; Go it alone
+                </li>
+            </ul>
+        </section>
+
+        <!-- CARD 3: MY BEST FRIEND -->
+        <section class="relative overflow-hidden bg-emerald-500/[0.06] backdrop-blur-sm rounded-2xl border border-emerald-400/20 p-5 sm:p-6 flex flex-col justify-between min-h-0 shadow-lg shadow-black/40 transition-colors duration-300 hover:border-emerald-300/40">
+            <div class="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-emerald-400 via-teal-400 to-transparent"></div>
+            <div class="flex items-center justify-between border-b border-emerald-400/20 pb-2">
+                <h2 class="text-xl sm:text-2xl font-extrabold text-emerald-300">
+                    My Best Friend
+                </h2>
+                <span class="text-xs font-bold text-emerald-500/70">3</span>
+            </div>
+            <div class="my-auto grid grid-cols-2 gap-4 text-lg sm:text-xl font-bold text-slate-100">
+                <ul class="space-y-2">
+                    <li class="flex items-center gap-2.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0 shadow-[0_0_12px_rgba(52,211,153,0.8)]"></span>
+                        Trustworthy &amp; Reliable
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0 shadow-[0_0_12px_rgba(52,211,153,0.8)]"></span>
+                        Outgoing
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0 shadow-[0_0_12px_rgba(52,211,153,0.8)]"></span>
+                        Supportive
+                    </li>
+                </ul>
+                <ul class="space-y-2 text-teal-200/90">
+                    <li class="flex items-center gap-2.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-slate-500 shrink-0"></span>
+                        Get on well
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-slate-500 shrink-0"></span>
+                        Go out
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-slate-500 shrink-0"></span>
+                        Never give up / fall out
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CARD 4: 5 DIFFICULT WORDS -->
+        <section class="relative overflow-hidden bg-gradient-to-br from-slate-800/90 via-slate-900 to-slate-950 rounded-2xl border border-white/10 p-5 sm:p-6 flex flex-col justify-between min-h-0 shadow-lg shadow-black/50 transition-colors duration-300 hover:border-amber-300/30">
+            <div class="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-amber-400 via-rose-400 to-transparent"></div>
+            <div class="flex items-center justify-between border-b border-white/10 pb-2">
+                <h2 class="text-xl sm:text-2xl font-extrabold text-amber-400">
+                    Difficult Words
+                </h2>
+                <span class="text-xs font-bold text-slate-500">4</span>
+            </div>
+            <div class="my-auto grid grid-cols-1 gap-2">
+                <div class="flex items-center justify-between bg-white/[0.04] border border-white/5 px-4 py-1.5 rounded-xl transition-colors duration-200 hover:bg-white/[0.09]">
+                    <span class="text-lg sm:text-xl font-extrabold text-white">1. Overwhelmed</span>
+                    <span class="text-sm sm:text-base font-medium text-slate-400">Abrumado</span>
+                </div>
+                <div class="flex items-center justify-between bg-white/[0.04] border border-white/5 px-4 py-1.5 rounded-xl transition-colors duration-200 hover:bg-white/[0.09]">
+                    <span class="text-lg sm:text-xl font-extrabold text-white">2. Sense</span>
+                    <span class="text-sm sm:text-base font-medium text-slate-400">Sentido</span>
+                </div>
+                <div class="flex items-center justify-between bg-white/[0.04] border border-white/5 px-4 py-1.5 rounded-xl transition-colors duration-200 hover:bg-white/[0.09]">
+                    <span class="text-lg sm:text-xl font-extrabold text-white">3. Reliable</span>
+                    <span class="text-sm sm:text-base font-medium text-slate-400">Confiable</span>
+                </div>
+                <div class="flex items-center justify-between bg-white/[0.04] border border-white/5 px-4 py-1.5 rounded-xl transition-colors duration-200 hover:bg-white/[0.09]">
+                    <span class="text-lg sm:text-xl font-extrabold text-white">4. Tough</span>
+                    <span class="text-sm sm:text-base font-medium text-slate-400">Difícil / Duro</span>
+                </div>
+                <div class="flex items-center justify-between bg-white/[0.04] border border-white/5 px-4 py-1.5 rounded-xl transition-colors duration-200 hover:bg-white/[0.09]">
+                    <span class="text-lg sm:text-xl font-extrabold text-white">5. Obstacle</span>
+                    <span class="text-sm sm:text-base font-medium text-slate-400">Obstáculo</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
